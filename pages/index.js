@@ -10,6 +10,14 @@ const APPS = [
     status: "active",
   },
   {
+    icon: "📈",
+    name: "경영실적",
+    nameKo: "품질지수 · 생산성 · 주간업무",
+    desc: "Korea Report 업로드 → Excel·PPT 자동 생성",
+    url: "https://dsc-fms-portal.vercel.app/reports",
+    status: "active",
+  },
+  {
     icon: "📊",
     name: "KPI Dashboard",
     nameKo: "KPI 현황판",
